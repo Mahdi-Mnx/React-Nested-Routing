@@ -1,12 +1,28 @@
-<<<<<<< HEAD
-# React-Nested-Routing
-=======
-# React + Vite
+# React Nested Routing
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React project for exploring nested client-side routing with React Router v6, built using Vite.
 
-Currently, two official plugins are available:
+## Getting started
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
->>>>>>> 6a2e500 (React Router)
+```sh
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite in your browser.
+
+## Available scripts
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server with hot reloading. |
+| `npm run build` | Create a production build. |
+| `npm run preview` | Preview the production build locally after building. |
+| `npm run lint` | Run ESLint checks. |
+
+## Technology
+
+- React 18
+- React Router DOM 6
+- Vite 5
+- ESLint
